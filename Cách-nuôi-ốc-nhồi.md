@@ -1,0 +1,2 @@
+Ốc gai nhồi hay còn gọi là ốc bươu đen là món ăn rất được ưa chuộng ở chợ. Nuôi ốc hương đang là hướng phát triển kinh tế mới, nhiều hộ nông dân thoát nghèo vươn lên làm giàu nhờ mô hình nuôi này. Kỹ thuật nuôi ốc hương tương đối đơn giản, cách chăm sóc cũng không quá phức tạp.
+[https://animalsworld.vn/cach-nuoi-oc-nhoi/](https://animalsworld.vn/cach-nuoi-oc-nhoi/)
