@@ -1,0 +1,2 @@
+Trước khi vào vấn đề nên cho mèo uống sữa gì? Chúng ta cùng giải đáp Mèo uống sữa có được không?. Câu trả lời là có một số loại sữa mèo sẽ không thể uống được. Vì hầu hết mèo không thể dung nạp được Lactose, điều này dẫn đến sử dụng sản phẩm sữa có thể làm cho mèo bị tiêu chảy hoặc nôn mửa. Trừ một số loại sữa được chế biến để dành riêng cho mèo và chứa  ít Lactose. Tuy nhiên, những loại sữa này cũng chỉ nên cho mèo sử dụng một lượng vừa phải.
+[https://animalsworld.vn/sua-cho-meo-uong/](https://animalsworld.vn/sua-cho-meo-uong/)
