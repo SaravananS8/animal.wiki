@@ -1,0 +1,3 @@
+Nếu bạn đang có ý định nuôi hoặc mua cầy hương thì đừng bỏ qua bài viết sau nhé. Bạn có thể cho tôi biết cầy hương là gì không? Giá hiện tại là bao nhiêu?
+Cầy hương là loài động vật hoang dã thường được tìm thấy ở các khu rừng nguyên sinh và rừng thứ sinh, rừng đầm lầy than bùn ngập nước theo mùa, rừng ngập mặn, đồn điền cọ dầu và tếch. Chúng cũng xuất hiện ở các công viên và khu vườn ngoại ô có cây ăn quả trưởng thành, cây vả và thảm thực vật chiếm ưu thế.
+[https://animalsworld.vn/cay-huong-la-gi/](https://animalsworld.vn/cay-huong-la-gi/)
