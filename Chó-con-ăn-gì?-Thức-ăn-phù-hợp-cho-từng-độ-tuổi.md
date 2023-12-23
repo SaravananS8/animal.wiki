@@ -1,0 +1,3 @@
+Hệ tiêu hóa của chó con còn rất non nớt và chưa hoàn thiện. Vì vậy, chế độ dinh dưỡng và thức ăn của chó con 1 tháng tuổi là mối quan tâm của rất nhiều người chuẩn bị nuôi chó.
+Dinh dưỡng hợp lý giúp chó con lớn lên khỏe mạnh, có nhiều năng lượng vận động, hoạt bát, nhanh nhẹn, ít ốm vặt và ít có nguy cơ mắc các bệnh nguy hiểm.
+[https://animalsworld.vn/cho-con-an-gi/](https://animalsworld.vn/cho-con-an-gi/)
