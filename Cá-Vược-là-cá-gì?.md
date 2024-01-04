@@ -1,0 +1,3 @@
+Cá Vược là loại cá ăn thịt khá hung dữ, thuộc bộ Perciformes. Chúng phấn bố ở hầu khắp các vùng đại dương trên thế giới. Theo từng nơi mà cá vược sẽ có từ loại và tên gọi khác nhau, ví dụ như: cá vược đen, cá vược đốm, cá vược mắt đỏ, cá vược châu Âu,… Đặc điểm chung của các loài này là thích nghi rất tốt với cả vùng nước mặn, ngọt và lợ, sống khá khỏe.
+Chúng phát triển rất nhanh và có giá trị kinh tế cao, tại Việt Nam cá vược là nguồn thủy sản tốt để khai thác xuất khẩu. Nhờ vào nguồn dinh dưỡng có trong thịt cá vược cao hơn một số loại cá khác nên chúng rất được ưa chuộng.
+[https://animalsworld.vn/ca-vuoc-gia-bao-nhieu-tien-1kg/](https://animalsworld.vn/ca-vuoc-gia-bao-nhieu-tien-1kg/)
