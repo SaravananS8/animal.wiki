@@ -1,0 +1,3 @@
+Con cà cuống có tên khoa học là lethocerus indicus, nó còn có nhiều tên gọi khác như cà đuống, long sắt. Chúng thuộc loài côn trùng bộ cánh nửa, nó thường sống ở những vùng đầm lầy, sông suối, ao hồ. Ở nước ta nó có nhiều ở các khu vực sông ngòi, nhất là vùng đồng bằng Sông Cửu Long, nhưng môi trường ngày càng ô nhiễm nên chúng càng ngày càng hiếm.
+Đặc điểm nhận biết con cà cuống khá dễ dàng, nó là loại côn trùng có cơ thể hình lá, dẹt tương đối giống với loài gián. Chiều dài từ 6 đến 7cm và rộng bề ngang khoảng 2,5cm, cơ thể của chúng có màu nâu xám pha vàng nhạt, trên thân có nhiều vạch đen bóng.
+[https://animalsworld.vn/ca-cuong-la-con-gi/](https://animalsworld.vn/ca-cuong-la-con-gi/)
