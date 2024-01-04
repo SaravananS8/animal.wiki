@@ -1,0 +1,2 @@
+Trong loài mèo nói chung, mèo trắng thuần chủng là giống mèo quý hiếm và có số lượng ít nhất trong tất cả các loài mèo hiện nay. Theo nghiên cứu thì cấu tạo gen của loài mèo trắng thuần chủng sẽ khác xa với giống mèo khác. Những chú mèo trắng thường có bộ lông dài hoặc ngắn và là một giống duy nhất hoặc hỗn hợp.
+[https://animalsworld.vn/meo-long-trang-mat-xanh/](https://animalsworld.vn/meo-long-trang-mat-xanh/)
